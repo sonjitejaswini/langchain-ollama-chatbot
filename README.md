@@ -1,4 +1,4 @@
-# 🤖 LangChain Ollama Chatbot
+# 🤖 LangChain PDF based Ollama Chatbot
 
 A simple AI chatbot built using **Python, LangChain, Ollama, and Streamlit**.  
 The application uses the Llama 2 language model locally through Ollama and provides a simple web-based chat interface.
